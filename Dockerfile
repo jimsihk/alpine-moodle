@@ -1,5 +1,5 @@
 ARG ARCH=quay.io/
-FROM ${ARCH}jimsihk/alpine-php-nginx:84.28.5@sha256:c73f97bfedc9c67ca8c91ec9c1e58b219d324ea3c316682b376d444035704155
+FROM ${ARCH}jimsihk/alpine-php-nginx:84.28.6@sha256:0828a53f6b7d03d2cf9bad5f3374949e962b0870e708ac2627bd737b59832a3f
 
 LABEL Description="Lightweight Moodle container with NGINX & PHP-FPM based on Alpine Linux." \
       Maintainer="99048231+jimsihk@users.noreply.github.com"
