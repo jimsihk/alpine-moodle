@@ -1,7 +1,7 @@
 services:
 
   postgres:
-    image: postgres:17-alpine
+    image: postgres:17-alpine@sha256:69bacad2d537e24ac7f3e54cf875c3f0c2e8a985a40db3f63d27ab777748cd67
     restart: unless-stopped
     environment:
       - POSTGRES_PASSWORD=moodle
@@ -62,7 +62,7 @@ services:
         condition: service_healthy
 
   sut:
-    image: alpine:latest
+    image: alpine:latest@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
     depends_on:
       - app
     command: sh -c "apk add --no-cache python3 && /tmp/run_tests.sh"
