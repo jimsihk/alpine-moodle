@@ -11,7 +11,7 @@ services:
     depends_on: []
 
   replica:
-    image: postgres:17
+    image: postgres:17@sha256:1b1eb5b6a5814539681da4115da7c68dba070af277f94e0a771b05d3b2ff4b3a
     environment:
       POSTGRES_PASSWORD: moodledbpass
       POSTGRES_USER: moodledbuser
@@ -23,7 +23,7 @@ services:
       retries: 30
 
   pgbouncer-replica:
-    image: edoburu/pgbouncer:latest
+    image: edoburu/pgbouncer:latest@sha256:60da975e9d47dd4785df5f855ee803dd54a185cc9509a6c81497b18756cabc08
     environment:
       DB_USER: moodledbuser
       DB_PASSWORD: moodledbpass
