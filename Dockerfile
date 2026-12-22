@@ -7,11 +7,11 @@ LABEL Description="Lightweight Moodle container with NGINX & PHP-FPM based on Al
 # renovate: datasource=apk depName=dcron versioning=loose
 ARG DCRON_VERSION="=4.6-r0"
 # renovate: datasource=apk depName=libcap versioning=loose
-ARG LIBCAP_VERSION="=2.78-r0"
+ARG LIBCAP_VERSION="=2.78-r1"
 # renovate: datasource=apk depName=git versioning=loose
-ARG GIT_VERSION="=2.54.1-r0"
+ARG GIT_VERSION="=2.56.1-r0"
 # renovate: datasource=apk depName=bash versioning=loose
-ARG BASH_VERSION="=5.3.9-r1"
+ARG BASH_VERSION="=5.3.9-r2"
 
 # renovate: datasource=apk depName=ghostscript versioning=loose
 ARG GHOSTSCRIPT_VERSION="=10.08.0-r0"
