@@ -1,5 +1,5 @@
 ARG ARCH=quay.io/
-FROM ${ARCH}jimsihk/alpine-php-nginx:84.28.8@sha256:58f2422e96d4cc93cdd7045884b5c57d7190a5b55dc5903e2ec4e58ee074e312
+FROM ${ARCH}jimsihk/alpine-php-nginx:84.29.0@sha256:4415d6df498d96f887fd251cf7bf474678e531f61513cbc14ce7554105d1c643
 
 LABEL Description="Lightweight Moodle container with NGINX & PHP-FPM based on Alpine Linux." \
       Maintainer="99048231+jimsihk@users.noreply.github.com"
@@ -7,11 +7,11 @@ LABEL Description="Lightweight Moodle container with NGINX & PHP-FPM based on Al
 # renovate: datasource=apk depName=dcron versioning=loose
 ARG DCRON_VERSION="=4.6-r0"
 # renovate: datasource=apk depName=libcap versioning=loose
-ARG LIBCAP_VERSION="=2.78-r0"
+ARG LIBCAP_VERSION="=2.78-r1"
 # renovate: datasource=apk depName=git versioning=loose
-ARG GIT_VERSION="=2.54.1-r0"
+ARG GIT_VERSION="=2.56.1-r0"
 # renovate: datasource=apk depName=bash versioning=loose
-ARG BASH_VERSION="=5.3.9-r1"
+ARG BASH_VERSION="=5.3.9-r2"
 
 # renovate: datasource=apk depName=ghostscript versioning=loose
 ARG GHOSTSCRIPT_VERSION="=10.08.0-r0"
