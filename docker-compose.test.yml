@@ -32,14 +32,14 @@ services:
       - pgbouncer
 
   postgres:
-    image: postgres:17
+    image: postgres:17@sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57
     environment:
       - POSTGRES_PASSWORD=moodledbpass
       - POSTGRES_USER=moodledbuser
       - POSTGRES_DB=moodle
 
   pgbouncer:
-    image: edoburu/pgbouncer:latest
+    image: edoburu/pgbouncer:latest@sha256:60da975e9d47dd4785df5f855ee803dd54a185cc9509a6c81497b18756cabc08
     environment:
       - DB_USER=moodledbuser
       - DB_PASSWORD=moodledbpass
@@ -52,10 +52,10 @@ services:
       - postgres
 
   redis:
-    image: redis/redis-stack-server
+    image: redis/redis-stack-server@sha256:798ab84d9f266936b034ab11c4d04a2b8e4b441884c5aa7d17ac951eefdf742a
 
   sut:
-    image: alpine:latest
+    image: alpine:latest@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
     depends_on:
       - app
     command: sh -c "apk add --no-cache python3 && /tmp/run_tests.sh"
