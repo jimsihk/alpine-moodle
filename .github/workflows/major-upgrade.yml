@@ -117,7 +117,7 @@ jobs:
 
       - name: Branch old version
         if: steps.next_moodle.outputs.ready == 'true' && inputs.dryrun != 'true'
-        uses: peterjgrainger/action-create-branch@4b81ce657e255acd677cc6c55c9c763654be3aef # v4.0.0
+        uses: peterjgrainger/action-create-branch@8d5801eaf5769d8ee26034caf2bab29404c0d4a2 # v4.0.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
